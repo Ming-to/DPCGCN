@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+medium_graph/data
+large_graph/data
+medium_graph/results/
+large_graph/results/
+.venv/
